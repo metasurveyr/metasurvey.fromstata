@@ -1,0 +1,53 @@
+Package: metasurvey.fromstata
+Title: Transpile STATA '.do' Files into 'metasurvey' Recipes
+Version: 0.1.0
+URL: https://metasurveyr.github.io/metasurvey.fromstata/,
+    https://github.com/metasurveyr/metasurvey.fromstata
+BugReports: https://github.com/metasurveyr/metasurvey.fromstata/issues
+Authors@R:
+    c(
+        person(
+            given = "Mauro",
+            family = "Loprete",
+            role = c("aut", "cre"),
+            email = "mauro.loprete@icloud.com",
+            comment = c(ORCID = "0000-0003-1560-0183")
+        ),
+        person(
+            given = "Natalia",
+            family = "da Silva",
+            role = "aut",
+            email = "natalia.dasilva@fcea.edu.uy",
+            comment = c(ORCID = "0000-0002-6031-7451")
+        ),
+        person(
+            given = "Fabricio",
+            family = "Machado",
+            role = "aut",
+            email = "fabricio.mch.slv@gmail.com",
+            comment = c(ORCID = "0009-0008-2653-9166")
+        )
+    )
+Description: Converts STATA '.do' processing scripts into reproducible
+    'metasurvey' recipes. Parses common STATA constructs (generate, replace,
+    recode, egen, foreach loops, label definitions) and emits equivalent
+    step-based transformations that can be versioned, validated, and applied to
+    new survey editions from R. Part of the 'metasurvey' ecosystem.
+License: GPL (>= 3)
+Depends:
+    R (>= 4.1)
+Imports:
+    metasurvey.core,
+    data.table (>= 1.14.2)
+Suggests:
+    lifecycle (>= 1.0.0),
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown
+Remotes:
+    metasurveyr/metasurvey.core
+Config/testthat/edition: 3
+Encoding: UTF-8
+Language: en-US
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
